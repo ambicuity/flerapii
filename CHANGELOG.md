@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-01
+
+### Changed
+- Added a manual Chrome Web Store review-status workflow (`cws-status.yml`) that reports the store review/publish state via `pnpm cws:status` without uploading or publishing anything.
+
 ### Added
 - Added comprehensive GitHub configuration (issue templates, PR template, CODEOWNERS, dependabot, labeler)
 - Added community files (CONTRIBUTING.md, SECURITY.md, CODE_OF_CONDUCT.md, CONTRIBUTORS.md)
